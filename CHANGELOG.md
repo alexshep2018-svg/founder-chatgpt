@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1 — Icon path and release consistency
+
+- Use explicit plugin-root-relative `./assets/founder-owl.png` for both icon fields in both manifests, as required by OpenAI packaging guidance.
+- Rebuild the downloadable ZIP, preserving every other member, and enforce the path prefix in CI. No business logic changed.
+
 ## 1.5.0 — Bilingual charts, market evidence and demand intervals
 
 - English and Russian decision reports and charts; locale-aware pricing surveys.

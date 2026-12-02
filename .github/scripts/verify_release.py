@@ -30,6 +30,7 @@ def main():
         assert legacy["version"] == modern["version"], "manifest version mismatch"
         for interface in (legacy["interface"], modern["extensions"]["com.openai"]["interface"]):
             for key in ("logo", "composerIcon"):
+                assert interface[key].startswith("./"), f"{key} must start with ./ "
                 assert interface[key].removeprefix("./") in expected, f"missing {key}"
         print(f"Founder {legacy['version']}: {len(names)} files verified against Git")
 if __name__ == "__main__":
