@@ -1,0 +1,19 @@
+{
+  "business": "Creator Hub — учебный пример",
+  "unit": "заказ",
+  "currency": "RUB",
+  "price": 4500,
+  "variable": [
+    {"label": "Работа над пакетом", "cost": 1350},
+    {"label": "Комиссия от цены", "rate": 0.03},
+    {"label": "Резерв на правки", "cost": 300}
+  ],
+  "fixed_monthly": [
+    {"label": "Инструменты", "cost": 1200}
+  ],
+  "startup": [],
+  "days_per_month": 20,
+  "capacity_per_day": 1,
+  "plan_per_month": 6,
+  "ramp_per_month": [1, 2, 3, 4, 4, 5, 6, 6, 6, 7, 7, 8]
+}

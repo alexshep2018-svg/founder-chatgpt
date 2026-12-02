@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder"
+  short_description: "Business ideas, pricing, cash flow and demand tests"
+  default_prompt: "Use $founder to assess my business idea, show your assumptions, and suggest one affordable test. Reply in the language of my question."

@@ -1,0 +1,77 @@
+{
+  "decision": "pilot",
+  "numbers": {
+    "currency": "USD",
+    "business": "Basic bike tune-up scenario (illustrative costs)",
+    "unit": "tune-up",
+    "price": 95,
+    "variable": [
+      {
+        "label": "Mechanic time: 0.9 hours at $30 per hour",
+        "cost": 27
+      },
+      {
+        "label": "Consumables",
+        "cost": 5
+      },
+      {
+        "label": "Payment fees",
+        "rate": 0.03
+      },
+      {
+        "label": "Rework allowance",
+        "cost": 5
+      },
+      {
+        "label": "Customer acquisition",
+        "cost": 10
+      }
+    ],
+    "fixed_monthly": [
+      {
+        "label": "Allocated bench and overhead",
+        "cost": 400
+      }
+    ],
+    "startup": [
+      {
+        "label": "Incremental supplies and setup",
+        "cost": 250
+      }
+    ],
+    "days_per_month": 20,
+    "capacity_per_day": 1,
+    "plan_per_month": 12
+  },
+  "reported": {
+    "contribution": 45.15,
+    "plan_monthly_revenue": 1140.0,
+    "plan_monthly_profit": 141.79999999999995,
+    "year1_revenue": 13680.0,
+    "year1_profit": 1701.5999999999995,
+    "year1_after_startup": 1451.5999999999995,
+    "cash_needed": 250.0,
+    "cash_needed_conservative": 1248.2,
+    "margin_at_plan": 0.12438596491228066
+  },
+  "demand_evidence": {},
+  "cash_budget": null,
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Acadia Cycling Base Camp posts a $95 Basic Tune in Bar Harbor, Maine.",
+      "kind": "observed",
+      "source": "https://acadiacyclingbasecamp.com/service",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "C2",
+      "text": "The example owes its positive base-case margin to assumed fees, costs and volume.",
+      "kind": "assumption",
+      "used_as_fact": false,
+      "limitations": "Business records, tax, receipts and paid demand unavailable."
+    }
+  ],
+  "reviews": [],
+  "report_digest": "ea896b61a072a780b759e81a90315eb4b8e38adc9028d995561787b4e1832dc1"
+}

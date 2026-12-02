@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "founder",
+  "version": "1.4.0",
+  "description": "Evaluate business ideas, pricing, unit economics and demand in English or Russian.",
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "sales",
+    "pricing",
+    "unit-economics",
+    "creator-hub",
+    "audit",
+    "risk",
+    "evidence",
+    "deliberation",
+    "regression",
+    "cash-flow"
+  ],
+  "author": {
+    "name": "Kras BS"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Founder",
+        "shortDescription": "Business ideas, tested",
+        "longDescription": "Evaluate a business idea before committing money. Compare published offers and prices, estimate unit economics and cash reserves, and design a low-cost demand test. Use structured reviews to challenge assumptions and check the arithmetic. Ask in English or Russian and get an answer in the language you choose.",
+        "developerName": "Kras BS",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Проверь бизнес-идею и предложи недорогой тест спроса.",
+          "Рассчитай юнит-экономику и консервативный денежный резерв.",
+          "Проведи перекрёстный аудит решения и зафиксируй уроки."
+        ],
+        "brandColor": "#233344",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "logo": "assets/founder-owl.png",
+        "composerIcon": "assets/founder-owl.png"
+      }
+    }
+  },
+  "repository": "https://github.com/alexshep2018-svg/founder-chatgpt"
+}
