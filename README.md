@@ -28,6 +28,10 @@ Founder replies in English or Russian. Use either language in the same project, 
 
 A focused question uses only the workflow it needs. For decisions about prices, launch, or spending, Founder distinguishes public facts, user inputs, estimates, and unknowns. Simulated buyers help surface objections. Paid demand requires observed orders. The audit scripts verify arithmetic and check the completeness of the review. Source verification depends on access to the original evidence.
 
+## Launch engine (1.6.0)
+
+Use `/founder-target` for reverse profit planning, `/founder-cash` for conditional delayed receipts, `/founder-first-sale` for pilot funnel economics, and `/founder-fast` for a concise review. See [launch workflows](skills/founder/references/launch-engine.md). The three sample inputs in `skills/founder/assets/launch-*.json` are illustrative, not observed demand. The original decision gate still requires verified cash timing; the new calendar does not automatically approve a launch.
+
 ## See a real-world example
 
 The bike tune-up walkthrough compares two local shops, a lower-cost safety check and rental. It charts official park activity and models workshop cash needs. Both languages use the same data. The example explains why a small paid cohort gives a wide range for conversion. [English walkthrough](examples/bike-tune-up/README.md) · [Пример на русском](examples/bike-tune-up/README.ru.md)
