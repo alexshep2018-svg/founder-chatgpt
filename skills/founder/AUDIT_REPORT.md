@@ -7,3 +7,14 @@ Verification: 31 unittest cases, including 500 deterministic randomized financia
 ## 1.3.0 — follow-up audit
 
 Re-ran the previous 31 tests and added 21 regression tests for debate, role conflicts, source report changes, malformed packets, local lesson persistence/replay, and conservative cash reserves. Ran 2,580 deterministic malformed-field mutations of a synthetic packet without an unhandled exception. The 500 randomized financial models and 2,500 stress scenario calculations are included in the existing tests. No live multi-agent behavior tests or external security audit were performed. Public release must exclude private project records and personal email. The journal and audit attestations do not prove independent agent activity or truth; corrections require actual verification. See references/deliberation.md.
+
+## 1.5.0 — charts, local market research and uncertainty
+
+The standard-library suite passed 58 tests. New coverage checks the 95% Wilson
+interval for zero, all and refunded orders, prevents interval claims for
+simulations, and compares plotted cash lows with the audited model across a
+capacity-limited seasonal ramp. Rendered English and Russian charts with
+Matplotlib 3.10.8. The bicycle example returned UNVALIDATED for demand and
+BLOCKED for pilot readiness, with agreement between both arithmetic paths.
+Reviewed the release archive and the public download. Chat UI rendering and
+the real business's private records are outside this run.

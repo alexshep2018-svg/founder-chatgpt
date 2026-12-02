@@ -70,6 +70,27 @@
       "kind": "assumption",
       "used_as_fact": false,
       "limitations": "Business records, tax, receipts and paid demand unavailable."
+    },
+    {
+      "id": "C3",
+      "kind": "observed",
+      "text": "Bar Harbor Bicycle Shop posts $95 labor for its Level 1 service, which includes wheel truing.",
+      "source": "https://barharborbike.com/bike-repairs/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "C4",
+      "kind": "observed",
+      "text": "NPS registered 4,079,318 recreation visits at Acadia in 2025. June through September accounted for 2,932,102 visits.",
+      "source": "https://irma.nps.gov/Stats/MvcReportViewer.aspx?Park=ACAD&_15=True&_16=True&_18=True&_19=True&_34=False&_35=False&_39=880px&_m=Remote&_r=%2FIRMA+Prod%2FSTATS%2FPark+Specific+Reports%2FRecreation+Visitors+By+Month+%281979+-+Last+Calendar+Year%29",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "C5",
+      "kind": "observed",
+      "text": "A local basic one-day rental is listed at $45, a substitute for one-day recreation.",
+      "source": "https://barharborbike.com/booknow/",
+      "date": "2026-12-02"
     }
   ],
   "reviews": [],

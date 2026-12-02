@@ -33,6 +33,22 @@ review when its inputs and report are unchanged. Changing presentation language
 does not require another search or calculation. If an audited artifact changes,
 bind the audit to its current version before presenting it as reviewed.
 
+## Detailed reports and charts | Подробные отчёты и графики
+
+For a detailed review, follow [the report workflow](references/decision-report.md).
+Lead with the decision, then explain the buyer, alternatives, source quality,
+and the economics in plain language. Plot the figures with the largest effect
+on the decision and explain each chart. Use conditional scenarios until real
+orders and a usable denominator support an observed conversion estimate.
+When reporting one cohort, show both its raw counts and the interval with
+its assumptions. End with a measurable test and a stopping rule.
+
+Для подробного разбора начни с вывода, затем покажи покупателя, альтернативы,
+источники и главные цифры. Сопроводи графики объяснением, как они влияют на
+решение. Для реальных продаж покажи число оплат, размер группы и границы
+неопределённости. Если таких данных нет, рассчитай порог окупаемости и предложи
+тест с понятным условием остановки.
+
 ## Evidence and reviews
 
 Read the [evidence standard](references/evidence-first.md) before any material

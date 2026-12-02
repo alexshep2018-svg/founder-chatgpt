@@ -21,8 +21,8 @@ Founder replies in English or Russian. Use either language in the same project, 
 | Task | What Founder returns |
 | --- | --- |
 | Assess an idea or offer | The buyer, the problem, a concrete offer, and the assumptions that could change the decision |
-| Compare competitors | Published prices, what each offer includes, source links, dates, and comparison limits |
-| Price a service | Cost per sale, contribution, break-even, cash reserve, and downside scenarios |
+| Compare competitors | Local prices and service scope, customer alternatives, seasonal evidence, and data gaps |
+| Price a service | Cost per sale and charts for break-even, monthly sensitivity, and the annual cash path |
 | Prepare first sales | A customer segment, an outreach draft, and a pilot with a cost limit and stopping rule |
 | Review a launch plan | Checks of evidence, finances, demand, operations, logic, and downside, followed by an arbiter's findings |
 
@@ -30,7 +30,17 @@ A focused question uses only the workflow it needs. For decisions about prices, 
 
 ## See a real-world example
 
-The bike tune-up walkthrough uses a real shop's published `$95` price and labels hypothetical costs and volume. Both languages use the same financial model and checks. [English walkthrough](examples/bike-tune-up/README.md) · [Пример на русском](examples/bike-tune-up/README.ru.md)
+The bike tune-up walkthrough compares two local shops, a lower-cost safety check and rental. It charts official park activity and models workshop cash needs. Both languages use the same data. The example explains why a small paid cohort gives a wide range for conversion. [English walkthrough](examples/bike-tune-up/README.md) · [Пример на русском](examples/bike-tune-up/README.ru.md)
+
+## Build your own charts
+
+With Matplotlib 3.4+ available in Python, run the chart script on a Founder financial model.
+
+```sh
+python3 skills/founder/scripts/charts.py examples/bike-tune-up/numbers.json --language en --out founder/economics.png
+```
+
+Set `--language ru` for Russian. The chart labels cash after costs and before receipts within the same month. For an observed sales cohort, the demand checker returns a 95% Wilson interval under binomial assumptions. The interval quantifies sampling uncertainty for that cohort. Changes in channel, season and customer mix need separate observations.
 
 ## Run the calculators locally
 

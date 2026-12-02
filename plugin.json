@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "founder",
-  "version": "1.4.0",
-  "description": "Evaluate business ideas, pricing, unit economics and demand in English or Russian.",
+  "version": "1.5.0",
+  "description": "Bilingual business research, financial charts, pricing and demand tests in ChatGPT.",
   "license": "MIT",
   "keywords": [
     "business",
@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "Founder",
         "shortDescription": "Business ideas, tested",
-        "longDescription": "Evaluate a business idea before committing money. Compare published offers and prices, estimate unit economics and cash reserves, and design a low-cost demand test. Use structured reviews to challenge assumptions and check the arithmetic. Ask in English or Russian and get an answer in the language you choose.",
+        "longDescription": "Evaluate a business idea before committing money. Compare local offers and seasonal evidence, visualize break-even, cash needs and downside scenarios, and design a low-cost demand test. See what observed sales say about conversion and how much uncertainty remains. Use Founder in English or Russian.",
         "developerName": "Kras BS",
         "category": "Productivity",
         "defaultPrompt": [
