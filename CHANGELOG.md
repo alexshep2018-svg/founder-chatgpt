@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0 — Lean launch engine
+
+- Add conditional target-profit, delayed-receipt cash and first-sale funnel calculators with Decimal arithmetic.
+- Add four workflow routes, examples and 20 regression tests including 1,200 deterministic randomized scenarios.
+- Preserve prior business workflows and audit gates; synchronize both manifests and downloadable release.
+
 ## 1.5.1 — Icon path and release consistency
 
 - Use explicit plugin-root-relative `./assets/founder-owl.png` for both icon fields in both manifests, as required by OpenAI packaging guidance.

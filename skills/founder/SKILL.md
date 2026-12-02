@@ -134,3 +134,31 @@ Sample inputs include a [financial model](assets/numbers.example.json),
 a [RUB model](assets/numbers.creator-hub.json),
 a [buyer profile](assets/customer.example.json), and an [offer](assets/pitch.example.md).
 Treat their values as illustrative.
+
+## Lean launch workflow (1.6)
+
+Use [launch engine](references/launch-engine.md) for target profit, delayed
+receipts, first-sale tracking and a seven-day pilot. These routes extend, not
+replace, the existing economics, evidence and audit gates.
+
+- `/founder-target`: solve for the minimum whole monthly orders required for a
+  target operating profit, and compare with known capacity.
+- `/founder-cash`: calculate a conditional cash calendar with a uniform
+  whole-month receipt delay. Do not treat it as verified cash timing or bypass
+  the existing audit gate.
+- `/founder-first-sale`: choose one buyer, offer, channel, capped test and one
+  next action; track observed funnel counts and actual acquisition expenses.
+- `/founder-fast`: provide a short mobile-friendly answer: decision or unknown,
+  three key numbers, largest uncertainty, next action, stop rule. Do not skip
+  evidence or review requirements for material decisions. Use a deeper review
+  only when the decision requires it, not to imitate extra independent agents.
+
+When asked to find opportunities, compare a small number of buyer problems
+and feasible offers on the same currency, geography, time window and evidence
+standard. Rank by cost, contribution, capacity and strength of observed demand;
+mark missing values unknown, and never invent market size or success odds.
+Use existing sensitivity analysis for crash tests; do not duplicate engines.
+For promotion, draft one measurable experiment at a time; no posting, outreach,
+spending, or new external access without explicit authorization. Never present
+planned actions or simulated results as completed. No automatic self-training
+or background monitoring is provided by this workflow.
