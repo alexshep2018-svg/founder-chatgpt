@@ -8,7 +8,7 @@ Founder replies in English or Russian. Use either language in the same project, 
 
 ## Download and use
 
-1. Download the **founder.zip** asset from the [latest release](https://github.com/alexshep2018-svg/founder-chatgpt/releases/latest). The ZIP includes the owl shown above, with both its plugin logo and chat icon configured.
+1. Download [founder.zip](https://github.com/alexshep2018-svg/founder-chatgpt/raw/refs/heads/main/downloads/founder.zip). The ZIP includes the owl shown above, with both its plugin logo and chat icon configured.
 2. Upload the ZIP using Plugin Creator in ChatGPT to create a private installation in your account. The same source includes a compatibility manifest for local Codex plugin installs.
 3. Enable **Founder** and ask a business question in plain language. Install it once and use it in either language.
 
