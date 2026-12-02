@@ -1,0 +1,40 @@
+{
+  "name": "founder",
+  "version": "1.3.0",
+  "description": "Evidence-first business decisions for ChatGPT: seven audit roles, structured debate, verified lessons, independent arithmetic and conservative cash controls.",
+  "license": "MIT",
+  "keywords": [
+    "business",
+    "sales",
+    "pricing",
+    "unit-economics",
+    "creator-hub",
+    "audit",
+    "risk",
+    "evidence",
+    "deliberation",
+    "regression",
+    "cash-flow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Founder",
+    "shortDescription": "Бизнес-идеи, цены, маржа и первые продажи",
+    "longDescription": "Проверка бизнес-идей, финансов, спроса и выполнимости. Семь ролей аудиторов, перекрёстные возражения, журнал проверенных уроков, независимый пересчёт и контроль кассового разрыва.",
+    "developerName": "Kras BS",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Проверь бизнес-идею и предложи недорогой тест спроса.",
+      "Рассчитай юнит-экономику и консервативный денежный резерв.",
+      "Проведи перекрёстный аудит решения и зафиксируй уроки."
+    ],
+    "brandColor": "#233344",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "author": {
+    "name": "Kras BS"
+  }
+}
